@@ -63,7 +63,7 @@ def hashrate_from_difficulty(diff, block_time=BLOCK_TIME):
     return diff * (2 ** 32) / block_time
 
 
-def walk_headers(n_blocks, sleep=0.34):
+def walk_headers(n_blocks, sleep=1.1):
     """Walk back n_blocks from the tip collecting num_tx / size / time."""
     tip = get(f"{WOC}/chain/info")
     h = tip["bestblockhash"]
